@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: blog-app
+  threads:
+    virtual:
+      enabled: true
+
+beansprout:
+  title: My Blog
+  description: Notes on Java and Spring-boot.
+  author: Sana Praveen
+  posts:
+    location: file:src/main/resources/posts/
+    reload: true
